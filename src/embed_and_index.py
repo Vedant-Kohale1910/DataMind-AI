@@ -14,7 +14,7 @@ from src.chroma_client import get_vectorstore, get_cloud_client, COLLECTION_NAME
 BATCH_SIZE = 200
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_JSON_DIR = os.path.join(PROJECT_ROOT, "data", "processed_jsons")
+DEFAULT_JSON_DIR = os.path.join(PROJECT_ROOT, "data", "processed_jsons_fixed")
 
 
 def load_all_documents(json_dir):
